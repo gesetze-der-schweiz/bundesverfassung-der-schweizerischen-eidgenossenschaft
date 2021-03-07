@@ -16,6 +16,7 @@
 - [Art. 8 · Rechtsgleichheit](art-008.md)
 - [Art. 9 · Schutz vor Willkür und Wahrung von Treu und Glauben](art-009.md)
 - [Art. 10 · Recht auf Leben und auf persönliche Freiheit](art-010.md)
+- [Art. 10a · Verbot der Verhüllung des eigenen Gesichts](art-010a.md)
 - [Art. 11 · Schutz der Kinder und Jugendlichen](art-011.md)
 - [Art. 12 · Recht auf Hilfe in Notlagen](art-012.md)
 - [Art. 13 · Schutz der Privatsphäre](art-013.md)
