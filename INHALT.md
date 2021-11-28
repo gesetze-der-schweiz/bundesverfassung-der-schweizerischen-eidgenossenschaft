@@ -159,6 +159,7 @@
 - [Art. 116 · Familienzulagen und Mutterschaftsversicherung](art-116.md)
 - [Art. 117 · Kranken- und Unfallversicherung](art-117.md)
 - [Art. 117a · Medizinische Grundversorgung](art-117a.md)
+- [Art. 117b · Pflege](art-117b.md)
 - [Art. 118 · Schutz der Gesundheit](art-118.md)
 - [Art. 118a · Komplementärmedizin](art-118a.md)
 - [Art. 118b · Forschung am Menschen](art-118b.md)
