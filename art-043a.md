@@ -14,7 +14,7 @@ Das Gemeinwesen, das die Kosten einer staatlichen Leistung trägt, kann über di
 
 4
 
-Leistungen der Grundversorgung müssen allen Personen in vergleichbarer Weise offen stehen.
+Leistungen der Grundversorgung müssen allen Personen in vergleichbarer Weise offenstehen.
 
 5
 
