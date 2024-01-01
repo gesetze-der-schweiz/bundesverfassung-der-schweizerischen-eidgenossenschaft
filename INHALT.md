@@ -182,6 +182,7 @@
 - [Art. 127 · Grundsätze der Besteuerung](art-127.md)
 - [Art. 128 · Direkte Steuern](art-128.md)
 - [Art. 129 · Steuerharmonisierung](art-129.md)
+- [Art. 129a · Besondere Besteuerung grosser Unternehmensgruppen](art-129a.md)
 - [Art. 130 · Mehrwertsteuer](art-130.md)
 - [Art. 131 · Besondere Verbrauchssteuern](art-131.md)
 - [Art. 132 · Stempelsteuer und Verrechnungssteuer](art-132.md)
